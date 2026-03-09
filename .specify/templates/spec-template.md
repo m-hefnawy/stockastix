@@ -100,6 +100,22 @@
 - **[Entity 1]**: [What it represents, key attributes without implementation]
 - **[Entity 2]**: [What it represents, relationships to other entities]
 
+### Constitution Alignment *(mandatory)*
+
+- **CA-001 Spec-First**: List user stories and FR IDs that define the MVP slice
+  for this feature.
+- **CA-002 Data Quality**: Define expected data quality checks (schema,
+  completeness, duplicates, freshness/drift) and medallion layer transitions if
+  data processing is in scope.
+- **CA-003 Modularity and Contracts**: Identify module boundaries and contract
+  interfaces (API/events/adapters), including ERP adapter expectations when
+  external systems are involved.
+- **CA-004 Explainability and HITL**: Define what decision explanations must be
+  produced and where human approval is required.
+- **CA-005 Reproducibility and SaaS Path**: State reproducibility requirements
+  (versioned parameters, deterministic setup where applicable) and any
+  multi-tenant scalability assumptions.
+
 ## Success Criteria *(mandatory)*
 
 <!--

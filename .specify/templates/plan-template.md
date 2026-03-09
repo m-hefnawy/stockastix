@@ -31,7 +31,20 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+- `Spec-First Delivery`: Plan links each technical decision to specific user
+  stories and FR IDs from `spec.md`.
+- `Data-Quality-First Medallion Pipelines`: Plan defines bronze/silver/gold
+  flow, quality gates, lineage expectations, and where model consumption occurs.
+- `Modular Architecture and API Contracts`: Plan defines module boundaries,
+  FastAPI contract surfaces, ERP adapter strategy, and frontend integration mode.
+- `Explainability + HITL`: Plan specifies explainability artifacts and identifies
+  approval checkpoints for high-impact decisions.
+- `MVP + Reproducibility + SaaS Readiness`: Plan defines P1 MVP slice,
+  reproducibility approach (versioning/parameters/seeds), and tenant-scaling
+  assumptions.
+
+If any gate fails, document the exception in `Complexity Tracking` with owner,
+time-bound mitigation, and explicit approval.
 
 ## Project Structure
 
