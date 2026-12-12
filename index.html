@@ -5,12 +5,12 @@
 <meta name="color-scheme" content="light">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Stockastix: demand forecasting and inventory optimization</title>
-<meta name="description" content="Stockastix STX forecasts demand for every item with its range of likely outcomes, then sets safety stock, reorder points and order sizes. Works with SAP, Odoo or Excel. Qatar and GCC.">
+<meta name="description" content="STX Forecast predicts demand for every item and turns it into reorder points and safety stock. Start with a free lookback on your top 50 items. For distributors and parts importers in Qatar and the GCC.">
 <meta name="robots" content="index, follow">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Stockastix">
 <meta property="og:title" content="Stockastix: demand forecasting and inventory optimization">
-<meta property="og:description" content="Stockastix STX forecasts demand for every item with its range of likely outcomes, then sets safety stock, reorder points and order sizes. Works with SAP, Odoo or Excel. Qatar and GCC.">
+<meta property="og:description" content="STX Forecast predicts demand for every item and turns it into reorder points and safety stock. Start with a free lookback on your top 50 items. For distributors and parts importers in Qatar and the GCC.">
 <meta property="og:url" content="https://stockastix.io/">
 <meta property="og:image" content="https://stockastix.io/images/hero-inventory.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -164,6 +164,18 @@ input[type=range]{width:100%;accent-color:var(--accb);height:34px;margin:0}
 .inds{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 32px;margin-top:40px;font:600 15px Inter,sans-serif;color:var(--ink)}
 .inds span::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--acc2);margin-right:10px;vertical-align:2px}
 
+
+/* start path */
+.path{list-style:none;padding:0;margin:56px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;counter-reset:p}
+.path li{position:relative;background:var(--card);border-radius:20px;box-shadow:var(--shadow);padding:28px 28px 30px 28px}
+.path li::before{counter-increment:p;content:"0" counter(p);position:absolute;top:28px;right:28px;font:800 15px "Plus Jakarta Sans",sans-serif;color:var(--acc)}
+.path li+li::after{content:"";position:absolute;left:-19px;top:50%;width:14px;height:14px;border-top:2px solid var(--acc2);border-right:2px solid var(--acc2);transform:translateY(-50%) rotate(45deg)}
+.path h3{margin-top:16px}
+.path p{margin-top:8px;font-size:15.5px}
+.tag.soon{background:#fdf0e3;color:#9a4d0b}
+#next .lead{max-width:40em;margin-inline:auto}
+@media(max-width:900px){.path{grid-template-columns:minmax(0,1fr)}.path li+li::after{left:50%;top:-17px;transform:translateX(-50%) rotate(135deg)}}
+
 /* health */
 .offer{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:48px 72px;align-items:center}
 .replay{height:300px}
@@ -247,7 +259,7 @@ footer{background:var(--pale);font-size:15px}
       <svg width="36" height="36" viewBox="0 0 40 40" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f766e"/><stop offset="1" stop-color="#14a38f"/></linearGradient></defs><rect x="7" y="7" width="26" height="26" rx="4" transform="rotate(45 20 20)" fill="url(#lg)"/><path d="M12 23 L17 18 L22 22 L29 14" stroke="#fff" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
       <span><span data-brand="brand">Stockastix</span><small class="nav-sub">Forecast. Optimize.</small></span>
     </a>
-    <div class="links"><a href="#how">How it works</a><a href="#products">Products</a><a href="#teams">Who it's for</a><a href="#health">Health check</a><a href="#faq">FAQ</a></div>
+    <div class="links"><a href="#health">Free lookback</a><a href="#how">How it works</a><a href="#products"><span data-brand="product">STX</span> Forecast</a><a href="#teams">Who it's for</a><a href="#faq">FAQ</a></div>
     <a class="btn main navcta" href="#contact">Book a demo<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
   </nav>
 </div>
@@ -255,17 +267,17 @@ footer{background:var(--pale);font-size:15px}
 <header class="band hero" id="top">
   <div class="wrap herogrid">
     <div>
-      <span class="eyebrow"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M1 10 C4 10 5 3 7 3 S10 9 13 9" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg>Demand forecasting and inventory optimization</span>
+      <span class="eyebrow"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M1 10 C4 10 5 3 7 3 S10 9 13 9" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg>Demand forecasting for distributors and parts importers</span>
       <h1>Predict demand.<br><span class="hl">Optimize stock.</span></h1>
-      <p class="lead"><span data-brand="product">STX</span> forecasts every item with its full range of likely outcomes, then sets safety stock, reorder points and order sizes for the service level you choose. It works alongside SAP, Odoo or your spreadsheets.</p>
+      <p class="lead"><span data-brand="product">STX</span> Forecast predicts every item with its full range of likely outcomes, then sets reorder points and safety stock for the service level you choose, alongside SAP, Odoo or Excel. Start with a free lookback: what last year's stock cost you, in riyals.</p>
       <div class="acts">
-        <a class="btn main" href="#contact">Book a demo<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-        <a class="btn" href="#health">Get a health check<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="btn main" href="#health">Get a free lookback<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="btn" href="#contact">Book a demo<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       </div>
       <div class="stats">
-        <div><b>1 upload</b><span>To get started from Excel</span></div>
-        <div><b>4</b><span>Demand patterns handled</span></div>
-        <div><b>Per item</b><span>Service level you set</span></div>
+        <div><b>Free</b><span>Lookback on your top 50 items</span></div>
+        <div><b>3 weeks</b><span>Or less for a full health check</span></div>
+        <div><b>1 upload</b><span>From Excel or your ERP</span></div>
       </div>
     </div>
     <div class="media">
@@ -295,7 +307,36 @@ footer{background:var(--pale);font-size:15px}
   </div>
 </section>
 
-<section class="band pale">
+<section class="band pale" id="health">
+  <div class="wrap offer">
+    <div>
+      <span class="eyebrow">Start with a free lookback</span>
+      <h2>What if you'd had <span class="hl"><span data-brand="product">STX</span> a year ago?</span></h2>
+      <p class="lead">Send 12 to 24 months of sales history with your stock levels. We replay the past year with <span data-brand="product">STX</span> Forecast and compare it with what actually happened, in riyals.</p>
+      <ul class="ticks">
+        <li><span>Stockouts that would have been avoided, and the sales behind them</span></li>
+        <li><span>Excess and dead stock, by segment</span></li>
+        <li><span>Cash tied up, then and with the new policy</span></li>
+        <li><span>The items to fix first</span></li>
+      </ul>
+      <p class="fine">We sign a confidentiality agreement (NDA) with you before you share any data, use it only for your report, and delete your files 90 days after we deliver it.</p>
+      <div class="acts"><a class="btn main" href="#contact">Ask for a free lookback<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+    </div>
+    <div class="chartcard">
+      <div class="fig replay" role="img" aria-label="Sample chart over 52 weeks: actual stock swings and hits zero several times; the replayed policy stays lower and never runs out"><svg id="replay"></svg></div>
+      <div class="legend"><span><i style="background:#a9b6c2"></i>What happened</span><span><i style="background:var(--acc2)"></i>Replayed with an <span data-brand="product">STX</span> policy</span><span>Illustration with made-up data</span></div>
+    </div>
+  </div>
+  <div class="wrap">
+    <ol class="path" aria-label="How to start">
+      <li><span class="tag now">Free</span><h3>Mini lookback</h3><p>Your top 50 items by value: stock-outs and excess stock last year, in QAR. Ready 3 to 5 days after your export.</p></li>
+      <li><span class="tag">Fixed price</span><h3>Health check</h3><p>Every item, a backtest against your current method, new reorder points and safety stock, and a settings file for your ERP. 2 to 3 weeks.</p></li>
+      <li><span class="tag">3 months</span><h3>Pilot</h3><p><span data-brand="product">STX</span> Forecast runs weekly on your data, with an order list we review with your buyers every two weeks.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band">
   <div class="wrap split">
     <div>
       <span class="eyebrow plain">Why <span data-brand="product">STX</span></span>
@@ -311,7 +352,7 @@ footer{background:var(--pale);font-size:15px}
   </div>
 </section>
 
-<section class="band" id="how">
+<section class="band pale" id="how">
   <div class="wrap explain">
     <div>
       <span class="eyebrow plain">Predict to optimize</span>
@@ -330,7 +371,7 @@ footer{background:var(--pale);font-size:15px}
   </div>
 </section>
 
-<section class="band pale" id="year">
+<section class="band" id="year">
   <div class="wrap">
     <div class="center"><span class="eyebrow plain">See it in motion</span><h2>A year of one part, week by week</h2><p class="lead">Watch <span data-brand="product">STX</span> run one part for a year next to a fixed plan set once from last year. Demand comes in week by week against the forecast. When the stock position reaches the reorder point, <span data-brand="product">STX</span> places an order, and it arrives after the supplier lead time.</p></div>
     <div class="movie">
@@ -349,7 +390,7 @@ footer{background:var(--pale);font-size:15px}
   </div>
 </section>
 
-<section class="band" style="padding-top:clamp(56px,7vw,100px)">
+<section class="band pale">
   <div class="wrap">
     <span class="eyebrow plain">How it works</span>
     <h2>From your data to an ordering policy</h2>
@@ -364,7 +405,7 @@ footer{background:var(--pale);font-size:15px}
 
 <section class="band" id="products">
   <div class="wrap">
-    <div class="center"><span class="eyebrow plain">Products</span><h2>Three products, one view of demand and supply</h2></div>
+    <div class="center"><span class="eyebrow plain">Products</span><h2>Start with <span data-brand="product">STX</span> Forecast, then optimize</h2></div>
     <div class="prods">
       <article class="prod">
         <div class="head"><h3><span data-brand="product">STX</span> Forecast</h3><span class="tag now">First release</span></div>
@@ -390,9 +431,17 @@ footer{background:var(--pale);font-size:15px}
         </ul>
         <div class="fig" role="img" aria-label="Curve: inventory cost rises slowly up to about 95 percent service, then steeply"><svg id="curve"></svg></div>
       </article>
+    </div>
+  </div>
+</section>
+
+<section class="band pale" id="next">
+  <div class="wrap">
+    <div class="center"><span class="eyebrow plain">Coming next</span><h2>Built on the same forecast</h2><p class="lead">In development now. Tell us if one of these fits your business and we'll show you where it stands.</p></div>
+    <div class="prods">
       <article class="prod wide">
         <div>
-          <div class="head"><h3><span data-brand="product">STX</span> Cover</h3><span class="tag">Preview</span></div>
+          <div class="head"><h3><span data-brand="product">STX</span> Cover</h3><span class="tag soon">Coming next</span></div>
           <p class="for">For project and make-to-order manufacturers</p>
           <p>Material coverage for every project and order, down every level of the bill of material.</p>
           <ul class="ticks sm">
@@ -409,7 +458,7 @@ footer{background:var(--pale);font-size:15px}
       </article>
       <article class="prod wide dlr">
         <div>
-          <div class="head"><h3><span data-brand="product">STX</span> for car dealers</h3><span class="tag">Preview</span></div>
+          <div class="head"><h3><span data-brand="product">STX</span> for car dealers</h3><span class="tag soon">Coming next</span></div>
           <p class="for">For single and multi-brand dealer groups</p>
           <p>Vehicles and aftersales parts for every brand you sell, ordered from market demand rather than manufacturer push.</p>
           <ul class="ticks sm">
@@ -429,7 +478,7 @@ footer{background:var(--pale);font-size:15px}
   </div>
 </section>
 
-<section class="band pale" id="teams">
+<section class="band" id="teams">
   <div class="wrap">
     <div class="center"><span class="eyebrow plain">Who it's for</span><h2>Built for the teams that keep parts on the shelf</h2></div>
     <div class="people">
@@ -437,31 +486,10 @@ footer{background:var(--pale);font-size:15px}
       <article class="pcard"><figure class="photo"><img src="images/workshop.jpg" style="object-position:38% 50%" alt="A mechanic checking a car on a tablet"></figure><div class="cap"><h3>Workshops and service</h3><p>Fewer jobs waiting for a part. Critical parts get more cover through risk settings.</p></div></article>
       <article class="pcard"><figure class="photo"><img src="images/team.jpg" style="object-position:45% 50%" alt="A team talking around a computer in an office"></figure><div class="cap"><h3>Planners and buyers</h3><p>A short list of order signals instead of thousands of spreadsheet rows, and a clear service and cash trade-off for leadership.</p></div></article>
     </div>
-    <div class="inds"><span>Car dealers and parts distributors</span><span>Retailers</span><span>Manufacturers</span><span>Spare parts and MRO</span></div>
+    <div class="inds"><span>Distributors and wholesalers</span><span>Spare parts importers</span><span>Manufacturers</span><span>Car dealers</span><span>Retailers</span></div>
   </div>
 </section>
 
-<section class="band" id="health">
-  <div class="wrap offer">
-    <div>
-      <span class="eyebrow">Inventory health check</span>
-      <h2>What if you'd had <span class="hl"><span data-brand="product">STX</span> a year ago?</span></h2>
-      <p class="lead">Send 12 to 24 months of sales or consumption history with your stock levels. We replay the past year with <span data-brand="product">STX</span> policies and compare it with what actually happened.</p>
-      <ul class="ticks">
-        <li><span>Stockouts that would have been avoided, and the sales behind them</span></li>
-        <li><span>Excess and dead stock, by segment</span></li>
-        <li><span>Cash tied up, then and with the new policy</span></li>
-        <li><span>The items to fix first</span></li>
-      </ul>
-      <p class="fine">We sign a confidentiality agreement (NDA) with you before you share any data, use it only for your report, and delete your files 90 days after we deliver it.</p>
-      <div class="acts"><a class="btn main" href="#contact">Request a health check<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
-    </div>
-    <div class="chartcard">
-      <div class="fig replay" role="img" aria-label="Sample chart over 52 weeks: actual stock swings and hits zero several times; the replayed policy stays lower and never runs out"><svg id="replay"></svg></div>
-      <div class="legend"><span><i style="background:#a9b6c2"></i>What happened</span><span><i style="background:var(--acc2)"></i>Replayed with an <span data-brand="product">STX</span> policy</span><span>Illustration with made-up data</span></div>
-    </div>
-  </div>
-</section>
 
 <section class="band pale" id="integrations">
   <div class="wrap">
@@ -480,7 +508,8 @@ footer{background:var(--pale);font-size:15px}
   <div class="wrap faqgrid">
     <div><span class="eyebrow plain">FAQ</span><h2>Common questions</h2><p class="lead">Anything else? Ask us when you book a demo.</p></div>
     <div>
-      <details open><summary>Does <span data-brand="product">STX</span> replace SAP or our ERP?</summary><p>No. Your ERP keeps running purchasing and planning. <span data-brand="product">STX</span> gives it better forecasts and stock settings, such as safety stock and reorder points.</p></details>
+      <details open><summary>What is in the free lookback?</summary><p>Your top 50 items by value, on one page: the stock-outs that could have been avoided last year and the excess stock you hold, in QAR. We sign an NDA before you send any data.</p></details>
+      <details><summary>Does <span data-brand="product">STX</span> replace SAP or our ERP?</summary><p>No. Your ERP keeps running purchasing and planning. <span data-brand="product">STX</span> gives it better forecasts and stock settings, such as safety stock and reorder points.</p></details>
       <details><summary>How much history do we need?</summary><p>12 to 24 months of sales or consumption history is a good start, weekly or monthly. The readiness check tells you what's missing.</p></details>
       <details><summary>Can we start without an integration?</summary><p>Yes. Start with an Excel or CSV upload and connect your ERP later.</p></details>
       <details><summary>How is this different from MRP safety stock?</summary><p>MRP usually works from one forecast number and a fixed safety stock. <span data-brand="product">STX</span> uses the full range of likely demand and your lead times to set stock for the service level you choose, item by item.</p></details>
@@ -491,10 +520,11 @@ footer{background:var(--pale);font-size:15px}
 <section class="band pale" id="contact">
   <div class="wrap contact">
     <div>
-      <span class="eyebrow plain">Book a demo</span>
+      <span class="eyebrow plain">Free lookback or demo</span>
       <h2>See <span data-brand="product">STX</span> on your own data</h2>
-      <p class="lead">Book a demo or ask for the health check. Tell us a little about your business and we'll come back to arrange a call.</p>
+      <p class="lead">Ask for the free 50-item lookback or book a demo. Tell us a little about your business and we'll come back to arrange a call.</p>
       <ul class="ticks sm">
+        <li><span>A free lookback on your top 50 items</span></li>
         <li><span>A 30-minute call with a planning specialist</span></li>
         <li><span>A walk-through on sample or your own data</span></li>
       </ul>
@@ -506,10 +536,10 @@ footer{background:var(--pale);font-size:15px}
       <label class="f">Company<input id="f-company" autocomplete="organization" required></label>
       <label class="f">Work email<input id="f-email" type="email" autocomplete="email" required></label>
       <label class="f">Phone (optional)<input id="f-phone" type="tel" autocomplete="tel"></label>
-      <label class="f">Industry<select id="f-industry"><option>Car dealer or parts distributor</option><option>Retail</option><option>Manufacturing</option><option>Other</option></select></label>
+      <label class="f">Industry<select id="f-industry"><option>Distribution or wholesale</option><option>Spare parts import</option><option>Manufacturing</option><option>Car dealer</option><option>Retail</option><option>Other</option></select></label>
       <label class="f">Main system<select id="f-system"><option>SAP</option><option>Odoo</option><option>Excel or spreadsheets</option><option>Other ERP</option></select></label>
       <label class="f full">What would you like to improve?<textarea id="f-msg"></textarea></label>
-      <label class="check full"><input type="checkbox" id="f-health" checked>I'm interested in the health check</label>
+      <label class="check full"><input type="checkbox" id="f-health" checked>I'd like the free 50-item lookback</label>
       <label class="check full"><input type="checkbox" id="f-news">Send me occasional Stockastix news. I can stop at any time.</label>
       <p class="full fine" style="margin-top:0">We use these details only to reply to your request. See our <a href="privacy.html">privacy notice</a>.</p>
       <div class="full" style="display:flex;flex-wrap:wrap;gap:16px;align-items:center"><button class="btn main" type="submit">Send request<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></button><span id="formnote" role="status"></span></div>
@@ -520,8 +550,8 @@ footer{background:var(--pale);font-size:15px}
 <footer class="band" style="padding-block:64px 30px">
   <div class="wrap">
     <div class="fcols">
-      <div><b class="flogo"><svg width="28" height="28" viewBox="0 0 40 40" aria-hidden="true"><defs><linearGradient id="lg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f766e"/><stop offset="1" stop-color="#14a38f"/></linearGradient></defs><rect x="7" y="7" width="26" height="26" rx="4" transform="rotate(45 20 20)" fill="url(#lg2)"/><path d="M12 23 L17 18 L22 22 L29 14" stroke="#fff" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-brand="brand">Stockastix</span></b><p>Demand forecasting and inventory optimization for mid-size companies in Qatar and the GCC. Built by <span data-brand="company">OptiChains Consulting</span>.</p></div>
-      <div><b>Product</b><a href="#products"><span data-brand="product">STX</span> Forecast</a><a href="#products"><span data-brand="product">STX</span> Optimize</a><a href="#products"><span data-brand="product">STX</span> Cover</a><a href="#health">Health check</a></div>
+      <div><b class="flogo"><svg width="28" height="28" viewBox="0 0 40 40" aria-hidden="true"><defs><linearGradient id="lg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f766e"/><stop offset="1" stop-color="#14a38f"/></linearGradient></defs><rect x="7" y="7" width="26" height="26" rx="4" transform="rotate(45 20 20)" fill="url(#lg2)"/><path d="M12 23 L17 18 L22 22 L29 14" stroke="#fff" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-brand="brand">Stockastix</span></b><p>Demand forecasting and inventory optimization for distributors, parts importers and manufacturers in Qatar and the GCC. Built by <span data-brand="company">OptiChains Consulting</span>.</p></div>
+      <div><b>Product</b><a href="#products"><span data-brand="product">STX</span> Forecast</a><a href="#products"><span data-brand="product">STX</span> Optimize</a><a href="#next">Coming next</a><a href="#health">Free lookback</a></div>
       <div><b>Company</b><a href="#teams">Who it's for</a><a href="#integrations">Integrations</a><a href="#faq">FAQ</a></div>
       <div><b>Contact</b><a href="#contact">Book a demo</a><a class="em" href="mailto:info@optichainsconsulting.com">info@optichainsconsulting.com</a><a href="privacy.html">Privacy notice</a><a href="terms.html">Terms of use</a></div>
     </div>
