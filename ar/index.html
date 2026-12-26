@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="light">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stockastix | اعرف وش بينباع، واشترِ على قدّه</title>
+<meta name="claude:search" content="The Arabic, right-to-left version of the Stockastix STX landing page for merchants, distributors and spare parts traders. Pale mint and white bands, a navy headline with one teal phrase, a warehouse photo in a white card with a floating sample item card, a free stock lookback offer with a sample chart, products, FAQ and a request form. Also an Arabic SaaS homepage or B2B landing page.">
+<meta name="description" content="STX Forecast يتوقع بيع كل صنف ويقول لك متى تطلب وكم تطلب. ابدأ بكشف مجاني لأهم 50 صنف عندك. للموزعين وتجار قطع الغيار في قطر والخليج.">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Stockastix">
+<meta property="og:locale" content="ar_QA">
+<meta property="og:title" content="Stockastix | المستودع مليان، والزبون ما لقى طلبه">
+<meta property="og:description" content="STX Forecast يتوقع بيع كل صنف ويقول لك متى تطلب وكم تطلب. ابدأ بكشف مجاني لأهم 50 صنف عندك.">
+<meta property="og:url" content="https://stockastix.io/ar/">
+<meta property="og:image" content="https://stockastix.io/images/hero-inventory.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="../images/favicon-v2.svg">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self'; connect-src 'self' https://formspree.io; form-action 'self' https://formspree.io; base-uri 'self'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="canonical" href="https://stockastix.io/ar/">
+<link rel="alternate" hreflang="en" href="https://stockastix.io/">
+<link rel="alternate" hreflang="ar" href="https://stockastix.io/ar/">
+<link rel="alternate" hreflang="x-default" href="https://stockastix.io/">
+<link rel="stylesheet" href="../fonts/fonts.css">
+<link rel="stylesheet" href="../fonts/fonts-ar.css">
+<style>
+/* VOICE occasion: an enterprise SaaS homepage that looks established, calm and easy on the eyes
+   IDEA a planning platform you could trust with your stock: airy space, a clear promise, real people at work beside the product
+   PICTURE a pale mint field with a faint dot grid, a big navy headline with one teal word, a photo in a white card with a floating forecast card
+   COLOUR white and pale mint #f2f8f6 grounds, navy #0b2545 ink, slate #5a6b80 text, teal #0f766e as the single accent
+   TYPE Plus Jakarta Sans 800/700 display + Inter text
+   LAYOUT laptop: words left, photo card right, stats row under the words; phone: stacked, photo after the buttons */
+:root{color-scheme:light;
+--bg:light-dark(#ffffff,#0d1620);--pale:light-dark(#f2f8f6,#121e29);--pale2:light-dark(#eaf3f7,#14212c);
+--ink:light-dark(#0b2545,#e8eff5);--text:light-dark(#5a6b80,#a9b8c6);--line:light-dark(#dfe7ee,#25333f);
+--card:light-dark(#ffffff,#162330);--acc:light-dark(#0f766e,#3cc2b1);--accb:#0f766e;--acc2:#14a38f;--tint:light-dark(#e0f2ee,#173532);
+--dot:light-dark(#cfdde4,#1f2d39);--f1:light-dark(#cdeae4,#1d3d39);--f2:light-dark(#7cc5b8,#2f7d72);--warm:light-dark(#c2610f,#f4a259);--ok:light-dark(#15803d,#4ade80);--late:light-dark(#dc2626,#f87171);--part:light-dark(#d97706,#fbbf24);--slow:light-dark(#7c3aed,#a78bfa);
+--shadow:0 24px 60px -20px rgba(11,37,69,.22),0 6px 18px -8px rgba(11,37,69,.10)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:110px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.7 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Plus Jakarta Sans",Inter,sans-serif;color:var(--ink);margin:0;text-wrap:balance}
+h1{font-size:clamp(40px,5.2vw,64px);line-height:1.08;font-weight:800;letter-spacing:-.025em}
+h2{font-size:clamp(30px,3.6vw,46px);line-height:1.12;font-weight:800;letter-spacing:-.02em}
+h3{font-size:20px;line-height:1.3;font-weight:700;letter-spacing:-.01em}
+p{margin:0}
+a{color:inherit}
+img{display:block;max-width:100%}
+.hl{background:linear-gradient(90deg,var(--accb),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.band{padding-block:clamp(64px,8vw,120px);padding-left:max(5vw,18px,env(safe-area-inset-left,0px));padding-right:max(5vw,18px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1200px;margin:0 auto}
+.pale{background:var(--pale)}
+.center{text-align:center}
+.center h2,.center .lead{margin-inline:auto}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font:700 13px/1 Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--acc);background:var(--tint);border-radius:999px;padding:9px 14px;margin-bottom:22px}
+.eyebrow.plain{background:none;padding:0;margin-bottom:14px}
+.lead{font-size:19px;max-width:34em;margin-top:20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:12px;font:600 16px Inter,sans-serif;text-decoration:none;cursor:pointer;white-space:nowrap;border:1.5px solid var(--line);background:var(--card);color:var(--ink);transition:transform .15s,box-shadow .15s}
+.btn.main{background:linear-gradient(135deg,var(--accb),var(--acc2));border-color:transparent;color:#fff;box-shadow:0 10px 24px -10px rgba(15,118,110,.6)}
+.btn:hover{transform:translateY(-1px)}
+.btn svg{width:16px;height:16px}
+:focus-visible{outline:3px solid var(--acc2);outline-offset:3px}
+
+/* nav */
+.navshell{position:sticky;top:0;z-index:20;padding:14px max(3vw,12px) 0}
+nav{max-width:1240px;margin:0 auto;display:flex;align-items:center;gap:28px;background:color-mix(in srgb,var(--card) 94%,transparent);backdrop-filter:blur(12px);border:1px solid var(--line);border-radius:18px;padding:12px 14px 12px 22px;box-shadow:0 10px 30px -18px rgba(11,37,69,.25)}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font:700 21px "Plus Jakarta Sans",sans-serif;letter-spacing:-.02em}
+.logo small{display:block;font:500 11px Inter,sans-serif;color:var(--text);letter-spacing:0;margin-top:-2px}
+.links{display:flex;gap:26px;margin-left:auto;font:600 15px Inter,sans-serif;white-space:nowrap}
+.links a{text-decoration:none;color:var(--ink);padding-block:10px}
+.links a:hover{color:var(--acc)}
+.navcta{min-height:46px;padding:0 20px;margin-left:auto}
+.links+.navcta{margin-left:0}
+
+/* hero */
+.hero{position:relative;margin-top:-80px;padding-top:150px;background:radial-gradient(1000px 500px at 85% 20%,var(--pale2),transparent 70%),linear-gradient(180deg,var(--pale),var(--bg))}
+.hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(var(--dot) 1.2px,transparent 1.3px);background-size:22px 22px;-webkit-mask-image:linear-gradient(180deg,#000 0%,transparent 85%);mask-image:linear-gradient(180deg,#000 0%,transparent 85%);pointer-events:none;opacity:.7}
+.herogrid{position:relative;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:56px 64px;align-items:center}
+.acts{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:44px;padding-top:30px;border-top:1px solid var(--line)}
+.stats b{display:block;font:800 clamp(30px,3vw,40px)/1 "Plus Jakarta Sans",sans-serif;color:var(--ink);letter-spacing:-.02em}
+.stats span{display:block;margin-top:10px;font:600 12px/1.4 Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase}
+.media{position:relative}
+.photo{position:relative;margin:0;overflow:hidden;border-radius:20px;background:linear-gradient(135deg,var(--tint),var(--pale2))}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.media .photo{aspect-ratio:1/1.02;border:8px solid var(--card);box-shadow:var(--shadow)}
+.fcard{position:absolute;left:-36px;bottom:36px;width:min(300px,72%);background:var(--card);border-radius:16px;box-shadow:var(--shadow);padding:16px 18px}
+.fcard .top{display:flex;justify-content:space-between;align-items:center;gap:8px;font:600 13px Inter,sans-serif;color:var(--ink)}
+.chip{font:700 11.5px Inter,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--acc);background:var(--tint);padding:4px 9px;border-radius:999px;white-space:nowrap}
+.fcard .num{display:flex;align-items:baseline;gap:8px;margin-top:6px}
+.fcard .num b{font:800 28px "Plus Jakarta Sans",sans-serif;color:var(--ink)}
+.fcard .num span{font-size:13px}
+.fcard small{display:block;font-size:12px;margin-top:4px}
+.fig{position:relative}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.fcard .fig{height:86px;margin-top:8px}
+.badge{position:absolute;right:-18px;top:34px;background:var(--card);border-radius:14px;box-shadow:var(--shadow);padding:12px 16px;display:flex;align-items:center;gap:12px}
+.badge .ring{width:42px;height:42px;border-radius:50%;background:conic-gradient(var(--acc2) 0 95%,var(--tint) 0);display:grid;place-items:center}
+.badge .ring::after{content:"";width:30px;height:30px;border-radius:50%;background:var(--card)}
+.badge b{display:block;font:800 20px/1.1 "Plus Jakarta Sans",sans-serif;color:var(--ink)}
+.badge span{font-size:12.5px}
+svg text{font:12.5px Inter,sans-serif;fill:var(--text);paint-order:stroke;stroke:var(--card);stroke-width:4px;stroke-linejoin:round}
+svg .tk{fill:var(--ink);font-weight:600}
+svg .at{fill:var(--acc);font-weight:700}
+svg .wt{fill:var(--warm);font-weight:700}
+
+/* measures */
+.measures{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:28px;margin-top:56px}
+.measures div{text-align:center}
+.mi{width:56px;height:56px;margin:0 auto 16px;border-radius:16px;background:var(--tint);display:grid;place-items:center}
+.mi svg{width:26px;height:26px}
+.measures b{display:block;font:700 17px "Plus Jakarta Sans",sans-serif;color:var(--ink)}
+.measures span{font-size:14.5px;line-height:1.5;display:block;margin-top:6px}
+
+/* split */
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px 80px;align-items:center}
+.split .photo{aspect-ratio:5/4;box-shadow:var(--shadow)}
+.ticks{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:18px}
+.ticks li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:12px}
+.ticks li::before{content:"";width:24px;height:24px;border-radius:50%;margin-top:3px;background:var(--tint) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M7 12.5l3 3 7-7' fill='none' stroke='%230f766e' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/18px no-repeat}
+.ticks b{color:var(--ink);font-weight:600}
+.ticks.sm{gap:12px;margin-top:20px;font-size:16px}
+
+/* explainer */
+.explain{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.3fr);gap:48px 72px;align-items:center}
+.ctl{margin-top:32px;display:grid;gap:8px}
+.ctl label{font-weight:600;color:var(--ink);display:flex;justify-content:space-between}
+input[type=range]{width:100%;accent-color:var(--accb);height:34px;margin:0}
+.readout{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin-top:22px;padding-top:22px;border-top:1px solid var(--line)}
+.readout b{display:block;font:800 32px/1.1 "Plus Jakarta Sans",sans-serif;color:var(--ink);white-space:nowrap;margin:4px 0}
+.readout small{font-size:14px;display:block;line-height:1.45}
+.chartcard{background:var(--card);border-radius:20px;box-shadow:var(--shadow);padding:26px}
+.dist{height:380px}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px;margin-top:60px;counter-reset:s}
+.step{position:relative;padding-top:26px;border-top:2px solid var(--line)}
+.step::before{counter-increment:s;content:"0" counter(s);position:absolute;top:-2px;left:0;width:48px;border-top:2px solid var(--acc2);padding-top:22px;font:800 15px "Plus Jakarta Sans",sans-serif;color:var(--acc)}
+.step h3{margin-top:30px}
+.step p{margin-top:10px;font-size:16px}
+
+/* products */
+.prods{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;margin-top:56px}
+.prod{background:var(--card);border-radius:22px;box-shadow:var(--shadow);padding:clamp(26px,3vw,40px);display:flex;flex-direction:column;gap:6px}
+.prod .head{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-bottom:6px}
+.tag{font:700 12px Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:5px 10px;border-radius:999px;background:var(--pale2);color:var(--text)}
+.tag.now{background:var(--tint);color:var(--acc)}
+.prod .fig{height:180px;margin-top:22px}
+.prod.wide{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.5fr);gap:8px 48px;align-items:center}
+.prod.wide .fig{height:auto;margin-top:0}
+.prod .for{font:600 14px Inter,sans-serif;color:var(--acc);margin-top:-2px}
+.cov .row{fill:var(--pale)}.cov text{stroke:none;font-size:12.5px}.cov .hd{fill:var(--text);font-weight:600}.cov .sm{font-weight:500;font-size:11.5px}.cov .nm{fill:var(--ink);font-weight:600}.cov .sb{fill:var(--text)}.cov .lnk{stroke:var(--dot);stroke-width:2;fill:none}.cov .gl{stroke:var(--line)}.cov .due{stroke:var(--ink);stroke-width:1.5;stroke-dasharray:4 4}.cov .duet{fill:var(--ink);font-weight:600}.cov .tdy{stroke:var(--text);stroke-width:1}.cov .gi,.cov .pt.g,.cov .flag.g{fill:var(--ok)}.cov .ri,.cov .pt.r,.cov .flag.r{fill:var(--late)}.cov .ic{stroke:#fff;stroke-width:2.2;fill:none;stroke-linecap:round;stroke-linejoin:round}.cov .bar.g{fill:var(--ok);opacity:.28}.cov .bar.r{fill:var(--late);opacity:.25}.cov .lb{font-weight:600}.cov .lb.g{fill:var(--ok)}.cov .lb.r{fill:var(--late)}.cov .ai,.cov .pt.a,.cov .flag.a{fill:var(--part)}.cov .lb.a{fill:var(--part)}.cov .bar.a{fill:var(--part);opacity:.28}.cov .dash.a{stroke:var(--part);stroke-width:2;stroke-dasharray:3 4}
+.covfig{overflow-x:auto}.covfig>svg.cov{position:static;display:block;width:100%;min-width:600px;height:auto}
+.covkey{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:10px;font-size:14px}.covkey i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:0}
+
+/* who */
+.people{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:56px}
+.pcard{position:relative;border-radius:20px;overflow:hidden;aspect-ratio:4/5;box-shadow:var(--shadow)}
+.pcard .photo{position:absolute;inset:0;border-radius:0}
+.pcard .cap{position:absolute;inset:auto 0 0 0;padding:90px 24px 24px;background:linear-gradient(180deg,transparent,rgba(8,26,48,.86));color:#e9f1f7}
+.pcard .cap h3{color:#fff}
+.pcard .cap p{font-size:15px;line-height:1.55;margin-top:8px}
+.pcard.empty .cap{background:none;color:var(--text);padding-top:24px}
+.pcard.empty .cap h3{color:var(--ink)}
+.inds{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 32px;margin-top:40px;font:600 15px Inter,sans-serif;color:var(--ink)}
+.inds span::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--acc2);margin-right:10px;vertical-align:2px}
+
+
+/* start path */
+.path{list-style:none;padding:0;margin:56px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;counter-reset:p}
+.path li{position:relative;background:var(--card);border-radius:20px;box-shadow:var(--shadow);padding:28px 28px 30px 28px}
+.path li::before{counter-increment:p;content:"0" counter(p);position:absolute;top:28px;right:28px;font:800 15px "Plus Jakarta Sans",sans-serif;color:var(--acc)}
+.path li+li::after{content:"";position:absolute;left:-19px;top:50%;width:14px;height:14px;border-top:2px solid var(--acc2);border-right:2px solid var(--acc2);transform:translateY(-50%) rotate(45deg)}
+.path h3{margin-top:16px}
+.path p{margin-top:8px;font-size:15.5px}
+.tag.soon{background:#fdf0e3;color:#9a4d0b}
+#next .lead{max-width:40em;margin-inline:auto}
+@media(max-width:900px){.path{grid-template-columns:minmax(0,1fr)}.path li+li::after{left:50%;top:-17px;transform:translateX(-50%) rotate(135deg)}}
+
+/* health */
+.offer{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:48px 72px;align-items:center}
+.replay{height:300px}
+.legend{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:14px;margin-top:14px}
+.legend i{display:inline-block;width:16px;height:4px;border-radius:2px;vertical-align:4px;margin-right:8px}
+
+/* integrations */
+.integ{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:52px;border-top:1px solid var(--line)}
+.integ div{padding:28px 24px 0 0}
+.integ div+div{padding-left:24px;border-left:1px solid var(--line)}
+.integ b{display:block;font:800 22px "Plus Jakarta Sans",sans-serif;color:var(--ink)}
+.integ span{font-size:15px;display:block;margin-top:6px}
+
+/* faq */
+.faqgrid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:40px 80px}
+details{border-bottom:1px solid var(--line);padding:22px 0}
+details:first-child{border-top:1px solid var(--line)}
+summary{cursor:pointer;font:700 18px "Plus Jakarta Sans",sans-serif;color:var(--ink);list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--acc);font-size:26px;line-height:1;font-weight:500}
+details[open] summary::after{content:"\2212"}
+details p{margin-top:12px;max-width:44em}
+
+/* contact */
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:48px 72px;align-items:start}
+.contact .photo{aspect-ratio:16/10;margin-top:36px;box-shadow:var(--shadow)}
+form{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 18px;background:var(--card);border-radius:22px;box-shadow:var(--shadow);padding:clamp(24px,3vw,40px)}
+label.f{display:grid;gap:7px;font:600 14.5px Inter,sans-serif;color:var(--ink)}
+.full{grid-column:1/-1}
+input:not([type]),input[type=email],input[type=tel],select,textarea{font:16px Inter,sans-serif;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:10px;padding:12px 14px;min-height:50px;width:100%}
+input:focus,select:focus,textarea:focus{border-color:var(--acc2);outline:none;box-shadow:0 0 0 4px var(--tint)}
+textarea{min-height:110px;resize:vertical}
+.check{display:flex;gap:10px;align-items:center;font-size:15px;color:var(--ink)}
+.check input{width:20px;height:20px;accent-color:var(--accb)}
+#formnote{font-size:15px}
+#formnote.ok{color:var(--acc);font-weight:600}
+.fine{font-size:15px;margin-top:18px}
+.fine a,.legal a,.tm a{color:inherit}
+.tm{font-size:13px;margin-top:14px;max-width:none}
+.fcols a.em{overflow-wrap:anywhere}
+
+footer{background:var(--pale);font-size:15px}
+.fcols{display:grid;grid-template-columns:minmax(0,1.6fr) repeat(3,minmax(0,1fr));gap:32px}
+.fcols b{color:var(--ink);display:block;margin-bottom:12px;font-family:"Plus Jakarta Sans",sans-serif}
+.fcols .flogo{display:flex;align-items:center;gap:9px;font-size:19px}
+.fcols a{display:block;text-decoration:none;padding:4px 0}
+.fcols a:hover{color:var(--acc)}
+.legal{border-top:1px solid var(--line);margin-top:44px;padding-top:22px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;font-size:14px}
+
+/* animated year */
+.movie{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:28px;margin-top:48px;background:var(--card);border-radius:22px;box-shadow:var(--shadow);padding:clamp(20px,2.6vw,32px)}
+.movie .fig{height:480px}
+.side{display:flex;flex-direction:column;gap:14px}
+.side div small{display:block;font:600 12px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase}
+.side div b{display:block;font:800 27px/1.15 "Plus Jakarta Sans",sans-serif;color:var(--ink);font-variant-numeric:tabular-nums}
+.side div em{display:block;font-style:normal;font-size:13.5px;margin-top:2px;font-variant-numeric:tabular-nums}
+.side .save{background:var(--tint);border-radius:14px;padding:12px 14px}
+.side .save b{color:var(--acc)}
+.mleg .note{flex-basis:100%;font-size:13.5px}
+.side .msg{font-size:14.5px;line-height:1.5;color:var(--ink);border-left:3px solid var(--acc2);padding:2px 0 2px 12px;min-height:66px}
+.side .btns{display:flex;gap:10px;margin-top:auto}
+.side .btn{min-height:46px;padding:0 18px}
+.mleg{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px 22px;font-size:14px}
+.mleg i{display:inline-block;width:16px;height:4px;border-radius:2px;vertical-align:4px;margin-right:8px}
+@media(max-width:900px){.movie{grid-template-columns:minmax(0,1fr)}.side{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.side .msg,.side .btns{grid-column:1/-1}.movie .fig{height:380px}}
+@media(max-width:1080px){.links{display:none}.measures{grid-template-columns:repeat(3,minmax(0,1fr))}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.integ{grid-template-columns:repeat(2,minmax(0,1fr))}.integ div:nth-child(3){border-left:0;padding-left:0}}
+@media(max-width:1080px){.prod.wide{grid-template-columns:minmax(0,1fr)}.prod.wide .fig{margin-top:18px}}
+@media(max-width:900px){.herogrid,.split,.explain,.prods,.offer,.contact,.faqgrid{grid-template-columns:minmax(0,1fr)}.people{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.media{margin:0 20px 20px}.split .photo{order:-1}.fcols{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.people,.steps,.integ,form,.fcols{grid-template-columns:minmax(0,1fr)}.integ div{border-left:0!important;padding-left:0!important}.measures{grid-template-columns:repeat(2,minmax(0,1fr))}.stats{gap:10px}.stats span{font-size:11px}.fcard{left:-14px;bottom:20px;width:78%}.badge{right:-10px;top:16px;padding:10px 12px}.media{margin:0 8px 10px}.nav-sub{display:none}.navcta{padding:0 14px}.dist{height:300px}.pcard{aspect-ratio:4/4.4}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+.dlv .band{fill:var(--ok);opacity:.09}.dlv .bandl{fill:var(--ok);font-weight:600;font-size:11.5px}.dlv .cb{opacity:.85}.dlv .cb.r{fill:var(--late)}.dlv .cb.a{fill:var(--part)}.dlv .cb.g{fill:var(--ok)}.dlv .cb.v{fill:var(--slow)}.dlv .vi{fill:var(--slow)}.dlv .ext{fill:var(--acc);fill-opacity:.12;stroke:var(--acc);stroke-width:1.6;stroke-dasharray:4 3}.dlv .push{fill:#94a3b8;fill-opacity:.15;stroke:#94a3b8;stroke-width:1.6;stroke-dasharray:4 3}.dlv .lb.t{fill:var(--acc)}.dlv .lb.m{fill:#64748b}.dlv .lb.v{fill:var(--slow)}
+.covkey .sq{width:18px;height:11px;border-radius:3px;vertical-align:-1px}.covkey .sq.ext{background:var(--tint);border:1.4px solid var(--acc)}.covkey .sq.push{background:#eef1f5;border:1.4px solid #94a3b8}
+.dlsave{display:flex;align-items:center;gap:14px;margin-top:14px;background:var(--tint);border-radius:14px;padding:12px 18px;font-size:15px;line-height:1.45;color:var(--ink)}.dlsave b{flex:none;font:800 30px/1 "Plus Jakarta Sans",sans-serif;color:var(--acc);letter-spacing:-.02em;white-space:nowrap}.dlsave span{flex:1 1 auto;min-width:0}
+/* language switch */
+.lang{font:600 15px Inter,sans-serif;text-decoration:none;color:var(--ink);padding:8px 12px;border:1.5px solid var(--line);border-radius:10px;white-space:nowrap}
+.lang:hover{border-color:var(--acc2)}
+.links+.lang{margin-left:22px}
+.lang+.navcta{margin-left:12px}
+@media(max-width:1080px){.lang{margin-left:auto}}
+@media(max-width:600px){.lang{padding:6px 10px;font-size:14px}}
+/* ---------- Arabic, right to left ---------- */
+body{font-family:"IBM Plex Sans Arabic",Inter,system-ui,sans-serif;line-height:1.8}
+h1,h2,h3{font-family:"IBM Plex Sans Arabic","Plus Jakarta Sans",Inter,sans-serif;letter-spacing:0;font-weight:700}
+h1{line-height:1.3}
+h2{line-height:1.35}
+h3{line-height:1.45}
+.eyebrow,.stats span{letter-spacing:0;text-transform:none;font-family:"IBM Plex Sans Arabic",Inter,sans-serif}
+.eyebrow{font-size:14px}
+.stats span{font-size:13px}
+.stats b{font-family:"IBM Plex Sans Arabic","Plus Jakarta Sans",sans-serif;letter-spacing:0}
+.lead b{color:var(--ink)}
+.btn,.links,.lang{font-family:"IBM Plex Sans Arabic",Inter,sans-serif}
+.btn svg{transform:scaleX(-1)}
+svg text{font-family:"IBM Plex Sans Arabic",Inter,sans-serif}
+.fig>svg{direction:ltr}
+input[type=email],input[type=tel]{text-align:right}
+.links{margin-left:0;margin-right:auto}
+.navcta{margin-left:0;margin-right:auto}
+.links+.lang{margin-left:0;margin-right:22px}
+.lang+.navcta{margin-left:0;margin-right:12px}
+.fcard{left:auto;right:-36px}
+.badge{right:auto;left:-18px}
+.step::before{left:auto;right:0}
+.covkey i{margin-right:0;margin-left:6px}
+.inds span::before{margin-right:0;margin-left:10px}
+.path li::before{right:auto;left:28px}
+.path li+li::after{left:auto;right:-19px;transform:translateY(-50%) rotate(-135deg)}
+.legend i{margin-right:0;margin-left:8px}
+.integ div+div{padding-left:0;border-left:0;padding-right:24px;border-right:1px solid var(--line)}
+@media(max-width:1080px){.lang{margin-right:auto}.integ div:nth-child(3){border-right:0;padding-right:0}}
+@media(max-width:900px){.path li+li::after{right:auto;left:50%;transform:translateX(-50%) rotate(135deg)}}
+@media(max-width:600px){.integ div{border-right:0!important;padding-right:0!important}.fcard{left:auto;right:-14px}.badge{right:auto;left:-10px}}
+</style>
+</head>
+<body>
+
+<div class="navshell">
+  <nav aria-label="القائمة">
+    <a class="logo" href="#top" aria-label="Stockastix، الصفحة الرئيسية">
+      <svg width="36" height="36" viewBox="0 0 40 40" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f766e"/><stop offset="1" stop-color="#14a38f"/></linearGradient></defs><rect x="7" y="7" width="26" height="26" rx="4" transform="rotate(45 20 20)" fill="url(#lg)"/><path d="M12 23 L17 18 L22 22 L29 14" stroke="#fff" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span><span data-brand="brand" dir="ltr">Stockastix</span><small class="nav-sub">توقّع، واطلب صح.</small></span>
+    </a>
+    <div class="links"><a href="#health">الكشف المجاني</a><a href="#how">كيف يشتغل</a><a href="#products"><span dir="ltr"><span data-brand="product">STX</span> Forecast</span></a><a href="#teams">لمن يناسب</a><a href="#faq">أسئلة</a></div>
+    <a class="lang" href="../" hreflang="en" lang="en">English</a>
+    <a class="btn main navcta" href="#contact">احجز موعد<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+  </nav>
+</div>
+
+<header class="band hero" id="top">
+  <div class="wrap herogrid">
+    <div>
+      <span class="eyebrow"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M1 10 C4 10 5 3 7 3 S10 9 13 9" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg>للموزعين وتجار قطع الغيار</span>
+      <!-- HERO SLOGAN: swap the h1 and the first sentence of the lead when Mohamed picks a slogan -->
+      <h1>المستودع مليان،<br><span class="hl">والزبون ما لقى طلبه.</span></h1>
+      <p class="lead"><b>اعرف وش بينباع، واشترِ على قدّه.</b> بضاعة راكدة في المستودع وفلوس متجمدة فيها، والأصناف اللي عليها طلب تخلص من الرف؟ <span dir="ltr"><span data-brand="product">STX</span> Forecast</span> يتوقع بيع كل صنف، ويقول لك متى تطلب وكم تطلب، وأنت شغال على نظامك نفسه: SAP أو Odoo أو Excel. ابدأ بكشف مجاني: كم كلّفك مخزون السنة اللي فاتت، بالريال.</p>
+      <div class="acts">
+        <a class="btn main" href="#health">اطلب كشف مجاني<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="btn" href="#contact">احجز موعد<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+      <div class="stats">
+        <div><b>مجاناً</b><span>كشف لأهم 50 صنف عندك</span></div>
+        <div><b>3 أسابيع</b><span>أو أقل لفحص المخزون كامل</span></div>
+        <div><b>ملف واحد</b><span>من Excel أو من نظامك</span></div>
+      </div>
+    </div>
+    <div class="media">
+      <figure class="photo"><img src="../images/hero-inventory.jpg" style="object-position:50% 12%" alt="موظف في المستودع يجرد البضاعة على جهاز تابلت"></figure>
+      <div class="badge" aria-label="مثال: هدف التوفر 95 بالمية"><div class="ring" aria-hidden="true"></div><div><b>95%</b><span>هدف التوفر</span></div></div>
+      <div class="fcard" aria-label="بطاقة صنف ببيانات تجريبية">
+        <div class="top"><span>فحمات فرامل أمامية</span><span class="chip">وقت الطلب</span></div>
+        <div class="num"><b>42</b><span>حبة، لما يوصل لها الرصيد اطلب</span></div>
+        <div class="fig" role="img" aria-label="رسم تجريبي: البيع الأسبوعي، وبعده مدى التوقع"><svg id="mini"></svg></div>
+        <small>بيانات تجريبية</small>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="band" id="why" style="padding-top:clamp(40px,5vw,72px)">
+  <div class="wrap center">
+    <span class="eyebrow plain">اللي تقدر تقيسه</span>
+    <h2>أرقام واضحة لكل صنف عندك</h2>
+    <div class="measures">
+      <div><div class="mi"><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="9" fill="none" stroke="var(--acc)" stroke-width="2"/><circle cx="13" cy="13" r="3.5" fill="var(--acc)"/></svg></div><b>دقة التوقع</b><span>لكل صنف، مقارنة بطريقة بسيطة</span></div>
+      <div><div class="mi"><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M4 13h18M13 5v16" stroke="var(--acc)" stroke-width="2" stroke-linecap="round"/><path d="M17 8l4 5-4 5" stroke="var(--acc)" stroke-width="2" fill="none" stroke-linecap="round"/></svg></div><b>زيادة أو ناقص؟</b><span>هل توقعاتك دايماً فوق أو تحت البيع</span></div>
+      <div><div class="mi"><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M13 4l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V7z" fill="none" stroke="var(--acc)" stroke-width="2" stroke-linejoin="round"/><path d="M9.5 13l2.5 2.5 4.5-5" stroke="var(--acc)" stroke-width="2" fill="none" stroke-linecap="round"/></svg></div><b>نسبة التوفر</b><span>كم مرة الصنف موجود لما الزبون يطلبه</span></div>
+      <div><div class="mi"><svg viewBox="0 0 26 26" aria-hidden="true"><rect x="4" y="13" width="5" height="9" rx="1.5" fill="var(--acc)" opacity=".5"/><rect x="10.5" y="8" width="5" height="14" rx="1.5" fill="var(--acc)" opacity=".75"/><rect x="17" y="4" width="5" height="18" rx="1.5" fill="var(--acc)"/></svg></div><b>المخزون يكفي كم</b><span>كم أسبوع بيع على الرف</span></div>
+      <div><div class="mi"><svg viewBox="0 0 26 26" aria-hidden="true"><rect x="3.5" y="7" width="19" height="13" rx="2.5" fill="none" stroke="var(--acc)" stroke-width="2"/><circle cx="13" cy="13.5" r="3" fill="none" stroke="var(--acc)" stroke-width="2"/></svg></div><b>فلوس في المستودع</b><span>قيمة البضاعة النايمة، لكل مجموعة</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band pale" id="health">
+  <div class="wrap offer">
+    <div>
+      <span class="eyebrow">ابدأ بكشف مجاني</span>
+      <h2>لو عرفت من سنة، <span class="hl">كنت وفّرت كم؟</span></h2>
+      <p class="lead">أرسل لنا مبيعات 12 إلى 24 شهر مع أرصدة المخزون. نعيد السنة اللي فاتت كأن <span dir="ltr"><span data-brand="product">STX</span> Forecast</span> كان شغال عندك، ونقارنها باللي صار فعلاً، بالريال.</p>
+      <ul class="ticks">
+        <li><span>البيع اللي راح عليك لما الصنف خلص، وكم كان بيجيب لك</span></li>
+        <li><span>البضاعة الزايدة والرواكد، لكل مجموعة</span></li>
+        <li><span>الفلوس المتجمدة في المستودع، قبل وبعد</span></li>
+        <li><span>الأصناف اللي تبدأ فيها أول</span></li>
+      </ul>
+      <p class="fine">نوقّع معك اتفاقية سرية (NDA) قبل ما ترسل أي بيانات، ونستخدمها لتقريرك بس، ونحذف ملفاتك بعد 90 يوم من تسليم التقرير.</p>
+      <div class="acts"><a class="btn main" href="#contact">اطلب الكشف المجاني<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+    </div>
+    <div class="chartcard">
+      <div class="fig replay" role="img" aria-label="رسم تجريبي لمدة 52 أسبوع: المخزون الفعلي يطلع وينزل ويوصل للصفر كذا مرة، والطلب بـ STX يبقى أقل وما يخلص"><svg id="replay"></svg></div>
+      <div class="legend"><span><i style="background:#a9b6c2"></i>اللي صار فعلاً</span><span><i style="background:var(--acc2)"></i>لو كان الطلب بـ <span data-brand="product">STX</span></span><span>رسم توضيحي بأرقام غير حقيقية</span></div>
+    </div>
+  </div>
+  <div class="wrap">
+    <ol class="path" aria-label="كيف تبدأ">
+      <li><span class="tag now">مجاناً</span><h3>كشف سريع</h3><p>أهم 50 صنف عندك حسب القيمة: وين خلصت البضاعة ووين زادت السنة اللي فاتت، بالريال. جاهز خلال 3 إلى 5 أيام من وصول ملفك.</p></li>
+      <li><span class="tag">سعر ثابت</span><h3>فحص المخزون كامل</h3><p>كل الأصناف، مقارنة مع طريقتك الحالية، متى تطلب وكم تخلي احتياط لكل صنف، وملف إعدادات جاهز لنظامك. من أسبوعين إلى 3 أسابيع.</p></li>
+      <li><span class="tag">3 شهور</span><h3>تجربة على شغلك</h3><p><span dir="ltr"><span data-brand="product">STX</span> Forecast</span> يشتغل كل أسبوع على بياناتك، ويطلع لك قائمة طلبيات نراجعها مع المشتريات كل أسبوعين.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap split">
+    <div>
+      <span class="eyebrow plain">ليش <span data-brand="product">STX</span>؟</span>
+      <h2>رقم واحد لكل صنف ما يكفي</h2>
+      <p class="lead">أغلب الأنظمة تشتغل على رقم بيع واحد، واحتياط ينحط مرة وينتسى. مع قطع الغيار والأصناف البطيئة، هالرقم يطلع غلط أغلب الأسابيع، وتدفع ثمنه مرتين: مرة لما الصنف يخلص ويروح الزبون، ومرة لما غيره يتكدس على الرف.</p>
+      <ul class="ticks">
+        <li><span><b>نواقص أقل.</b> الأصناف اللي ينتظرها الزبون والورشة تبقى على الرف، والاحتياط على قد تقلّب طلبها فعلاً.</span></li>
+        <li><span><b>بضاعة راكدة أقل.</b> لا تشتري احتياط لقطعة تنباع مرتين في السنة، وفكّ الفلوس المحبوسة في المستودع.</span></li>
+        <li><span><b>أرقام تقدر تتأكد منها.</b> تشوف دقة التوقع لكل صنف ومجموعة، وتعرف وين التوقع يفيدك.</span></li>
+      </ul>
+    </div>
+    <figure class="photo"><img src="../images/planning.jpg" alt="زميلين يشتغلون مع بعض على لابتوب"></figure>
+  </div>
+</section>
+
+<section class="band pale" id="how">
+  <div class="wrap">
+    <span class="eyebrow plain">كيف يشتغل</span>
+    <h2>من بياناتك إلى قائمة طلبيات</h2>
+    <div class="steps">
+      <div class="step"><h3>ارفع بياناتك</h3><p>ملف مبيعات أو صرف من Excel أو CSV، أو ربط مع SAP عن طريق API.</p></div>
+      <div class="step"><h3>نفحص البيانات</h3><p>نشوف طول التاريخ والفراغات والأرقام الشاذة وبيانات الأصناف، ونعطيك قائمة باللي يحتاج تصليح.</p></div>
+      <div class="step"><h3>نتوقع ونقيس</h3><p>كل صنف ياخذ الطريقة اللي تناسب نمط بيعه، والدقة قدامك مقارنة بطريقة بسيطة.</p></div>
+      <div class="step"><h3>نحدد متى وكم تطلب</h3><p>تختار نسبة التوفر اللي تبغاها، ويطلع لك الاحتياط وحد الطلب وكمية الطلبية، مجرّبة على بيع السنين اللي فاتت.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="products">
+  <div class="wrap">
+    <div class="center"><span class="eyebrow plain">المنتجات</span><h2>ابدأ بـ <span dir="ltr"><span data-brand="product">STX</span> Forecast</span>، وبعدها اضبط المخزون</h2></div>
+    <div class="prods">
+      <article class="prod">
+        <div class="head"><h3 dir="ltr"><span data-brand="product">STX</span> Forecast</h3><span class="tag now">الإصدار الأول</span></div>
+        <p>توقع بيع لكل صنف، مع صورة صريحة عن الدقة.</p>
+        <ul class="ticks sm">
+          <li><span>طرق إحصائية وتعلم آلي وطرق للأصناف اللي تنباع على فترات متباعدة، تنختار لكل صنف</span></li>
+          <li><span>توقع بمدى من الأقل للأعلى لكل صنف، بدل رقم واحد</span></li>
+          <li><span>الدقة، وهل التوقع عالي أو واطي، لكل صنف ومجموعة</span></li>
+          <li><span>تقسيم الأصناف حسب القيمة والتذبذب ونمط البيع</span></li>
+          <li><span>النتائج ترجع لـ SAP أو Excel</span></li>
+        </ul>
+        <div class="fig" role="img" aria-label="رسم تجريبي: البيع الشهري اللي فات، وبعده التوقع ومداه"><svg id="fc"></svg></div>
+      </article>
+      <article class="prod">
+        <div class="head"><h3 dir="ltr"><span data-brand="product">STX</span> Optimize</h3><span class="tag">التالي</span></div>
+        <p>سياسات مخزون مبنية على التوقع، والمقارنة كلها قدامك.</p>
+        <ul class="ticks sm">
+          <li><span>الاحتياط وحد الطلب من مدى التوقع ومدة التوريد</span></li>
+          <li><span>كميات طلب تحترم الحد الأدنى عند المورد</span></li>
+          <li><span>نسبة التوفر مقابل تكلفة المخزون، لكل مجموعة</span></li>
+          <li><span>احتياط أكبر للقطع المهمة</span></li>
+          <li><span>تجربة على البيع اللي فات قبل ما يتغير أي شي في نظامك</span></li>
+        </ul>
+        <div class="fig" role="img" aria-label="منحنى: تكلفة المخزون تزيد شوي شوي لين توفر 95 بالمية تقريباً، وبعدها تطلع بقوة"><svg id="curve"></svg></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band pale" id="next">
+  <div class="wrap">
+    <div class="center"><span class="eyebrow plain">قريباً</span><h2>مبني على نفس التوقع</h2><p class="lead">تحت التطوير الحين. إذا واحد منها يناسب شغلك، كلّمنا ونوريك وين وصلنا.</p></div>
+    <div class="prods">
+      <article class="prod">
+        <div class="head"><h3 dir="ltr"><span data-brand="product">STX</span> Cover</h3><span class="tag soon">قريباً</span></div>
+        <p class="for">للمصانع اللي تشتغل بالمشاريع وحسب طلب الزبون</p>
+        <p>تغطية المواد لكل مشروع وأمر شغل، في كل مستويات قائمة المواد.</p>
+        <ul class="ticks sm">
+          <li><span>قائمة المواد على تقويم: متى توصل كل مادة، ومتى يجهز كل أمر ومشروع</span></li>
+          <li><span>أخضر أو أصفر أو أحمر لكل مادة: موجودة كاملة، أو جزء منها، أو ما راح تكون موجودة في موعدها</span></li>
+          <li><span>الطلبات اللي تتنافس على نفس المادة، جنب بعض</span></li>
+          <li><span>جرّب "ماذا لو": غيّر مدة التوريد أو مواعيد الوصول أو طريقة التوزيع قبل ما تلتزم مع الزبون</span></li>
+        </ul>
+      </article>
+      <article class="prod">
+        <div class="head"><h3><span data-brand="product">STX</span> لوكالات السيارات</h3><span class="tag soon">قريباً</span></div>
+        <p class="for">للوكالات بماركة وحدة أو بأكثر من ماركة</p>
+        <p>السيارات وقطع الغيار لكل ماركة تبيعها، تطلبها حسب طلب السوق، مو حسب اللي يدفّه المصنع عليك.</p>
+        <ul class="ticks sm">
+          <li><span>كل موديل ولون خارجي وداخلي في شاشة وحدة، مع كم يوم يكفي المخزون</span></li>
+          <li><span>المواصفات الناقصة تطلبها، والبطيئة توقّفها أو تسوّي عليها عرض</span></li>
+          <li><span>قطع غيار الورشة موجودة على الرف، بدون ما تتكدس القطع البطيئة</span></li>
+          <li><span>عروض رمضان والإطلاقات والحملات مفصولة عن البيع العادي</span></li>
+          <li><span>كشف يوريك كم كنت وفّرت السنة اللي فاتت لو طلبت حسب السوق</span></li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="teams">
+  <div class="wrap">
+    <div class="center"><span class="eyebrow plain">لمن يناسب</span><h2>للفرق اللي مسؤولة عن البضاعة على الرف</h2></div>
+    <div class="people">
+      <article class="pcard"><figure class="photo"><img src="../images/parts-shop.jpg" alt="عمال يشيلون كراتين قدام رفوف مستودع مليانة"></figure><div class="cap"><h3>قطع الغيار والتوزيع</h3><p>آلاف الأصناف، أغلبها بطيئة أو بيعها متقطع. خلّ السريعة متوفرة دايماً، ووقّف التكديس في الباقي.</p></div></article>
+      <article class="pcard"><figure class="photo"><img src="../images/workshop.jpg" style="object-position:38% 50%" alt="ميكانيكي يفحص سيارة على تابلت"></figure><div class="cap"><h3>الورش والصيانة</h3><p>سيارات أقل تنتظر قطعة. والقطع المهمة تاخذ احتياط أكبر.</p></div></article>
+      <article class="pcard"><figure class="photo"><img src="../images/team.jpg" style="object-position:45% 50%" alt="فريق يتناقش حول كمبيوتر في المكتب"></figure><div class="cap"><h3>المخططين والمشتريات</h3><p>قائمة قصيرة بالطلبيات بدل آلاف الصفوف في الإكسل، وصورة واضحة للإدارة: التوفر مقابل الفلوس.</p></div></article>
+    </div>
+    <div class="inds"><span>الموزعين وتجار الجملة</span><span>مستوردين قطع الغيار</span><span>المصانع</span><span>وكالات السيارات</span><span>محلات التجزئة</span></div>
+  </div>
+</section>
+
+<section class="band pale" id="integrations">
+  <div class="wrap">
+    <span class="eyebrow plain">يشتغل مع نظامك</span>
+    <h2>خلّ نظامك على حاله، وأعطه أرقام أحسن.</h2>
+    <div class="integ">
+      <div><b>SAP</b><span>ربط عن طريق API، والنتايج ترجع للتخطيط</span></div>
+      <div><b>Odoo</b><span>ملفات تدخل، وتوصيات تطلع</span></div>
+      <div><b>Excel و CSV</b><span>ابدأ برفع ملف، بدون مشروع IT</span></div>
+      <div><b>API</b><span>للأنظمة الثانية ومستودعات البيانات</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="faq">
+  <div class="wrap faqgrid">
+    <div><span class="eyebrow plain">أسئلة</span><h2>أسئلة تتكرر</h2><p class="lead">عندك سؤال ثاني؟ اسألنا في الموعد.</p></div>
+    <div>
+      <details open><summary>وش يطلع في الكشف المجاني؟</summary><p>أهم 50 صنف عندك حسب القيمة، في صفحة وحدة: النواقص اللي كان ممكن تتفاداها السنة اللي فاتت، والبضاعة الزايدة اللي عندك، بالريال. نوقّع اتفاقية سرية (NDA) قبل ما ترسل أي بيانات.</p></details>
+      <details><summary>هل <span data-brand="product">STX</span> يغني عن SAP أو نظامك؟</summary><p>لا. نظامك يكمل شغله في المشتريات والتخطيط، و<span data-brand="product">STX</span> يعطيه توقعات وإعدادات مخزون أحسن، مثل الاحتياط وحد الطلب.</p></details>
+      <details><summary>كم شهر مبيعات نحتاج؟</summary><p>من 12 إلى 24 شهر مبيعات أو صرف، أسبوعي أو شهري، بداية ممتازة. وفحص البيانات يقول لك وش ناقص.</p></details>
+      <details><summary>نقدر نبدأ بدون ربط مع النظام؟</summary><p>أكيد. ابدأ بملف Excel أو CSV، والربط بعدين.</p></details>
+      <details><summary>وش الفرق عن الاحتياط في نظام MRP؟</summary><p>نظام MRP عادة يشتغل على رقم توقع واحد واحتياط ثابت. <span data-brand="product">STX</span> يشوف كل الاحتمالات للطلب ومدة التوريد، ويحدد المخزون حسب نسبة التوفر اللي تختارها، صنف صنف.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="band pale" id="contact">
+  <div class="wrap contact">
+    <div>
+      <span class="eyebrow plain">كشف مجاني أو موعد</span>
+      <h2>شوف <span data-brand="product">STX</span> على بياناتك</h2>
+      <p class="lead">اطلب الكشف المجاني لـ 50 صنف أو احجز موعد. اكتب لنا شوي عن شغلك، ونرجع لك نرتب مكالمة.</p>
+      <ul class="ticks sm">
+        <li><span>كشف مجاني لأهم 50 صنف عندك</span></li>
+        <li><span>مكالمة 30 دقيقة مع مختص تخطيط</span></li>
+        <li><span>عرض على بيانات تجريبية أو على بياناتك</span></li>
+      </ul>
+      <p class="fine">أو راسلنا على <a href="mailto:info@optichainsconsulting.com" dir="ltr">info@optichainsconsulting.com</a></p>
+    </div>
+    <form id="lead" novalidate>
+      <div aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden"><label>اتركه فاضي<input type="text" name="_gotcha" id="f-gotcha" tabindex="-1" autocomplete="off"></label></div>
+      <label class="f">اسمك<input id="f-name" autocomplete="name" required></label>
+      <label class="f">الشركة<input id="f-company" autocomplete="organization" required></label>
+      <label class="f">إيميل الشغل<input id="f-email" type="email" autocomplete="email" dir="ltr" required></label>
+      <label class="f">الجوال (اختياري)<input id="f-phone" type="tel" autocomplete="tel" dir="ltr"></label>
+      <label class="f">مجال شغلك<select id="f-industry"><option value="Distribution or wholesale">توزيع أو تجارة جملة</option><option value="Spare parts import">استيراد قطع غيار</option><option value="Manufacturing">مصنع</option><option value="Car dealer">وكالة سيارات</option><option value="Retail">محلات تجزئة</option><option value="Other">غير ذلك</option></select></label>
+      <label class="f">النظام اللي تستخدمه<select id="f-system"><option value="SAP">SAP</option><option value="Odoo">Odoo</option><option value="Excel or spreadsheets">Excel أو جداول</option><option value="Other ERP">نظام ثاني</option></select></label>
+      <label class="f full">وش اللي تبغى تضبطه في مخزونك؟<textarea id="f-msg"></textarea></label>
+      <label class="check full"><input type="checkbox" id="f-health" checked>أبغى الكشف المجاني لـ 50 صنف</label>
+      <label class="check full"><input type="checkbox" id="f-news">أرسلوا لي أخبار Stockastix من وقت لوقت. أقدر أوقفها متى ما بغيت.</label>
+      <p class="full fine" style="margin-top:0">نستخدم بياناتك بس عشان نرد على طلبك. شوف <a href="../privacy.html">سياسة الخصوصية</a> (بالإنجليزي).</p>
+      <div class="full" style="display:flex;flex-wrap:wrap;gap:16px;align-items:center"><button class="btn main" type="submit">أرسل الطلب<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></button><span id="formnote" role="status"></span></div>
+    </form>
+  </div>
+</section>
+
+<footer class="band" style="padding-block:64px 30px">
+  <div class="wrap">
+    <div class="fcols">
+      <div><b class="flogo"><svg width="28" height="28" viewBox="0 0 40 40" aria-hidden="true"><defs><linearGradient id="lg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f766e"/><stop offset="1" stop-color="#14a38f"/></linearGradient></defs><rect x="7" y="7" width="26" height="26" rx="4" transform="rotate(45 20 20)" fill="url(#lg2)"/><path d="M12 23 L17 18 L22 22 L29 14" stroke="#fff" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-brand="brand">Stockastix</span></b><p>توقع الطلب وضبط المخزون للموزعين وتجار قطع الغيار والمصانع في قطر والخليج. من <span data-brand="company">OptiChains Consulting</span>.</p></div>
+      <div><b>المنتجات</b><a href="#products" dir="ltr"><span data-brand="product">STX</span> Forecast</a><a href="#products" dir="ltr"><span data-brand="product">STX</span> Optimize</a><a href="#next">قريباً</a><a href="#health">الكشف المجاني</a></div>
+      <div><b>عن الشركة</b><a href="#teams">لمن يناسب</a><a href="#integrations">الربط مع الأنظمة</a><a href="#faq">أسئلة</a><a href="../" hreflang="en" lang="en">English</a></div>
+      <div><b>تواصل</b><a href="#contact">احجز موعد</a><a class="em" href="mailto:info@optichainsconsulting.com" dir="ltr">info@optichainsconsulting.com</a><a href="../privacy.html">سياسة الخصوصية</a><a href="../terms.html">شروط الاستخدام</a></div>
+    </div>
+    <div class="legal"><span>© 2026 <span data-brand="company">OptiChains Consulting</span>، الدوحة، قطر</span><span><a href="../privacy.html">الخصوصية</a> · <a href="../terms.html">الشروط</a></span><span>الصور: Pexels و Unsplash</span><span data-brand="domain">stockastix.io</span></div>
+    <p class="tm">SAP علامة تجارية لشركة SAP SE. وExcel علامة تجارية لشركة Microsoft. وOdoo علامة تجارية لشركة Odoo S.A. وStockastix غير تابعة لهذه الشركات ولا معتمدة منها.</p>
+  </div>
+</footer>
+
+<script src="../js/site-ar.js"></script>
+</body>
+</html>

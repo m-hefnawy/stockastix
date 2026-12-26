@@ -19,6 +19,9 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self'; connect-src 'self' https://formspree.io; form-action 'self' https://formspree.io; base-uri 'self'; object-src 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="canonical" href="https://stockastix.io/">
+<link rel="alternate" hreflang="en" href="https://stockastix.io/">
+<link rel="alternate" hreflang="ar" href="https://stockastix.io/ar/">
+<link rel="alternate" hreflang="x-default" href="https://stockastix.io/">
 <link rel="stylesheet" href="fonts/fonts.css">
 <style>
 /* VOICE occasion: an enterprise SaaS homepage that looks established, calm and easy on the eyes
@@ -249,6 +252,13 @@ footer{background:var(--pale);font-size:15px}
 .dlv .band{fill:var(--ok);opacity:.09}.dlv .bandl{fill:var(--ok);font-weight:600;font-size:11.5px}.dlv .cb{opacity:.85}.dlv .cb.r{fill:var(--late)}.dlv .cb.a{fill:var(--part)}.dlv .cb.g{fill:var(--ok)}.dlv .cb.v{fill:var(--slow)}.dlv .vi{fill:var(--slow)}.dlv .ext{fill:var(--acc);fill-opacity:.12;stroke:var(--acc);stroke-width:1.6;stroke-dasharray:4 3}.dlv .push{fill:#94a3b8;fill-opacity:.15;stroke:#94a3b8;stroke-width:1.6;stroke-dasharray:4 3}.dlv .lb.t{fill:var(--acc)}.dlv .lb.m{fill:#64748b}.dlv .lb.v{fill:var(--slow)}
 .covkey .sq{width:18px;height:11px;border-radius:3px;vertical-align:-1px}.covkey .sq.ext{background:var(--tint);border:1.4px solid var(--acc)}.covkey .sq.push{background:#eef1f5;border:1.4px solid #94a3b8}
 .dlsave{display:flex;align-items:center;gap:14px;margin-top:14px;background:var(--tint);border-radius:14px;padding:12px 18px;font-size:15px;line-height:1.45;color:var(--ink)}.dlsave b{flex:none;font:800 30px/1 "Plus Jakarta Sans",sans-serif;color:var(--acc);letter-spacing:-.02em;white-space:nowrap}.dlsave span{flex:1 1 auto;min-width:0}
+/* language switch */
+.lang{font:600 15px Inter,sans-serif;text-decoration:none;color:var(--ink);padding:8px 12px;border:1.5px solid var(--line);border-radius:10px;white-space:nowrap}
+.lang:hover{border-color:var(--acc2)}
+.links+.lang{margin-left:22px}
+.lang+.navcta{margin-left:12px}
+@media(max-width:1080px){.lang{margin-left:auto}}
+@media(max-width:600px){.lang{padding:6px 10px;font-size:14px}}
 </style>
 </head>
 <body>
@@ -260,6 +270,7 @@ footer{background:var(--pale);font-size:15px}
       <span><span data-brand="brand">Stockastix</span><small class="nav-sub">Forecast. Optimize.</small></span>
     </a>
     <div class="links"><a href="#health">Free lookback</a><a href="#how">How it works</a><a href="#products"><span data-brand="product">STX</span> Forecast</a><a href="#teams">Who it's for</a><a href="#faq">FAQ</a></div>
+    <a class="lang" href="ar/" hreflang="ar" lang="ar" dir="rtl">عربي</a>
     <a class="btn main navcta" href="#contact">Book a demo<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
   </nav>
 </div>
@@ -552,7 +563,7 @@ footer{background:var(--pale);font-size:15px}
     <div class="fcols">
       <div><b class="flogo"><svg width="28" height="28" viewBox="0 0 40 40" aria-hidden="true"><defs><linearGradient id="lg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f766e"/><stop offset="1" stop-color="#14a38f"/></linearGradient></defs><rect x="7" y="7" width="26" height="26" rx="4" transform="rotate(45 20 20)" fill="url(#lg2)"/><path d="M12 23 L17 18 L22 22 L29 14" stroke="#fff" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-brand="brand">Stockastix</span></b><p>Demand forecasting and inventory optimization for distributors, parts importers and manufacturers in Qatar and the GCC. Built by <span data-brand="company">OptiChains Consulting</span>.</p></div>
       <div><b>Product</b><a href="#products"><span data-brand="product">STX</span> Forecast</a><a href="#products"><span data-brand="product">STX</span> Optimize</a><a href="#next">Coming next</a><a href="#health">Free lookback</a></div>
-      <div><b>Company</b><a href="#teams">Who it's for</a><a href="#integrations">Integrations</a><a href="#faq">FAQ</a></div>
+      <div><b>Company</b><a href="#teams">Who it's for</a><a href="#integrations">Integrations</a><a href="#faq">FAQ</a><a href="ar/" hreflang="ar" lang="ar">عربي</a></div>
       <div><b>Contact</b><a href="#contact">Book a demo</a><a class="em" href="mailto:info@optichainsconsulting.com">info@optichainsconsulting.com</a><a href="privacy.html">Privacy notice</a><a href="terms.html">Terms of use</a></div>
     </div>
     <div class="legal"><span>© 2026 <span data-brand="company">OptiChains Consulting</span>, Doha, Qatar</span><span><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></span><span>Photos: Pexels and Unsplash</span><span data-brand="domain">stockastix.io</span></div>
