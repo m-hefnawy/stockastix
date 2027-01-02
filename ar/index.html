@@ -293,6 +293,14 @@ input[type=email],input[type=tel]{text-align:right}
 @media(max-width:1080px){.lang{margin-right:auto}.integ div:nth-child(3){border-right:0;padding-right:0}}
 @media(max-width:900px){.path li+li::after{right:auto;left:50%;transform:translateX(-50%) rotate(135deg)}}
 @media(max-width:600px){.integ div{border-right:0!important;padding-right:0!important}.fcard{left:auto;right:-14px}.badge{right:auto;left:-10px}}
+/* game button */
+.hero .acts{gap:10px}.hero .acts .btn{padding:0 18px}
+.game{background:var(--tint);border-color:transparent;color:var(--acc)}
+.game:hover{border-color:var(--acc2)}
+.navgame{min-height:46px;padding:0 16px;margin-right:-16px}
+.navgame+.navcta{margin-right:-16px}
+@media(max-width:1240px){.links{display:none}.links+.lang{margin-right:auto}}
+@media(max-width:600px){.navgame,.navcta svg{display:none}.navgame+.navcta{margin-right:-16px}}
 </style>
 </head>
 <body>
@@ -305,6 +313,7 @@ input[type=email],input[type=tel]{text-align:right}
     </a>
     <div class="links"><a href="#health">الكشف المجاني</a><a href="#how">كيف يشتغل</a><a href="#products"><span dir="ltr"><span data-brand="product">STX</span> Forecast</span></a><a href="#teams">لمن يناسب</a><a href="#faq">أسئلة</a></div>
     <a class="lang" href="../" hreflang="en" lang="en">English</a>
+    <a class="btn game navgame" href="https://game.stockastix.io/?lang=ar" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6a.6.6 0 0 0 .92.5l7.4-4.8a.6.6 0 0 0 0-1L5.92 2.7A.6.6 0 0 0 5 3.2z" fill="currentColor"/></svg>العب اللعبة</a>
     <a class="btn main navcta" href="#contact">احجز موعد<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
   </nav>
 </div>
@@ -319,6 +328,7 @@ input[type=email],input[type=tel]{text-align:right}
       <div class="acts">
         <a class="btn main" href="#health">اطلب كشف مجاني<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
         <a class="btn" href="#contact">احجز موعد<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="btn game" href="https://game.stockastix.io/?lang=ar" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6a.6.6 0 0 0 .92.5l7.4-4.8a.6.6 0 0 0 0-1L5.92 2.7A.6.6 0 0 0 5 3.2z" fill="currentColor"/></svg>العب اللعبة</a>
       </div>
       <div class="stats">
         <div><b>مجاناً</b><span>كشف لأهم 50 صنف عندك</span></div>
@@ -526,7 +536,7 @@ input[type=email],input[type=tel]{text-align:right}
       <p class="fine">أو راسلنا على <a href="mailto:info@optichainsconsulting.com" dir="ltr">info@optichainsconsulting.com</a></p>
     </div>
     <form id="lead" novalidate>
-      <div aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden"><label>اتركه فاضي<input type="text" name="_gotcha" id="f-gotcha" tabindex="-1" autocomplete="off"></label></div>
+      <div aria-hidden="true" style="position:absolute;right:-9999px;width:1px;height:1px;overflow:hidden"><label>اتركه فاضي<input type="text" name="_gotcha" id="f-gotcha" tabindex="-1" autocomplete="off"></label></div>
       <label class="f">اسمك<input id="f-name" autocomplete="name" required></label>
       <label class="f">الشركة<input id="f-company" autocomplete="organization" required></label>
       <label class="f">إيميل الشغل<input id="f-email" type="email" autocomplete="email" dir="ltr" required></label>
@@ -546,7 +556,7 @@ input[type=email],input[type=tel]{text-align:right}
   <div class="wrap">
     <div class="fcols">
       <div><b class="flogo"><svg width="28" height="28" viewBox="0 0 40 40" aria-hidden="true"><defs><linearGradient id="lg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f766e"/><stop offset="1" stop-color="#14a38f"/></linearGradient></defs><rect x="7" y="7" width="26" height="26" rx="4" transform="rotate(45 20 20)" fill="url(#lg2)"/><path d="M12 23 L17 18 L22 22 L29 14" stroke="#fff" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-brand="brand">Stockastix</span></b><p>توقع الطلب وضبط المخزون للموزعين وتجار قطع الغيار والمصانع في قطر والخليج. من <span data-brand="company">OptiChains Consulting</span>.</p></div>
-      <div><b>المنتجات</b><a href="#products" dir="ltr"><span data-brand="product">STX</span> Forecast</a><a href="#products" dir="ltr"><span data-brand="product">STX</span> Optimize</a><a href="#next">قريباً</a><a href="#health">الكشف المجاني</a></div>
+      <div><b>المنتجات</b><a href="#products" dir="ltr"><span data-brand="product">STX</span> Forecast</a><a href="#products" dir="ltr"><span data-brand="product">STX</span> Optimize</a><a href="#next">قريباً</a><a href="https://game.stockastix.io/?lang=ar" target="_blank" rel="noopener">العب اللعبة</a><a href="#health">الكشف المجاني</a></div>
       <div><b>عن الشركة</b><a href="#teams">لمن يناسب</a><a href="#integrations">الربط مع الأنظمة</a><a href="#faq">أسئلة</a><a href="../" hreflang="en" lang="en">English</a></div>
       <div><b>تواصل</b><a href="#contact">احجز موعد</a><a class="em" href="mailto:info@optichainsconsulting.com" dir="ltr">info@optichainsconsulting.com</a><a href="../privacy.html">سياسة الخصوصية</a><a href="../terms.html">شروط الاستخدام</a></div>
     </div>
