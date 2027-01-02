@@ -70,16 +70,16 @@ function drawCurve(){
 watch(curve,drawCurve);
 
 /* lookback replay */
-const W52=52,act=[],stx=[];{let a=40;for(let i=0;i<W52;i++){a-=Math.round(4+rnd()*8);if(a<0)a=0;if(i%9===5)a+=Math.round(40+rnd()*45);act.push(a)}
-let b=26;for(let i=0;i<W52;i++){b-=Math.round(4+rnd()*6);if(b<12)b+=24;stx.push(Math.max(6,b))}}
+const W52=52,OVER=48,act=[];{let a=40;for(let i=0;i<W52;i++){a-=Math.round(4+rnd()*8);if(a<0)a=0;if(i%9===5)a+=Math.round(40+rnd()*45);act.push(a)}}
 const replay=document.getElementById('replay');
 function drawReplay(){
   const W=replay.clientWidth,H=replay.clientHeight;if(!W||!H)return;
-  const ml=4,mr=8,mt=26,mb=26,vmax=Math.max(...act,...stx)*1.08;
+  const ml=4,mr=8,mt=26,mb=26,vmax=Math.max(...act)*1.08;
   const x=i=>ml+(W-ml-mr)*i/(W52-1),y=v=>H-mb-(H-mt-mb)*v/vmax;
   let s=`<line x1="${ml}" x2="${W-mr}" y1="${y(0)}" y2="${y(0)}" stroke="var(--line)"/>`;
+  /* shaded: stock above six weeks of the average demand of 8 a week */
+  act.forEach((v,i)=>{if(v>OVER)s+=`<rect x="${(x(i)-(W-ml-mr)/W52/2).toFixed(1)}" y="${y(v).toFixed(1)}" width="${((W-ml-mr)/W52+.5).toFixed(1)}" height="${(y(OVER)-y(v)).toFixed(1)}" fill="var(--f2)" opacity=".7"/>`});
   s+=`<polyline points="${pts(act.map((v,i)=>[x(i),y(v)]))}" fill="none" stroke="#a9b6c2" stroke-width="2.5" stroke-linejoin="round"/>`;
-  s+=`<polyline points="${pts(stx.map((v,i)=>[x(i),y(v)]))}" fill="none" stroke="var(--acc2)" stroke-width="3" stroke-linejoin="round"/>`;
   let outs=0;act.forEach((v,i)=>{if(v===0){outs++;s+=`<circle cx="${x(i)}" cy="${y(0)}" r="4.5" fill="var(--warm)"/>`}});
   s+=`<text x="${W-mr}" y="${mt-10}" text-anchor="end">المخزون خلال آخر 52 أسبوع</text>`;
   s+=`<text x="${ml}" y="${H-6}" class="wt">${outs} أسابيع كان الرف فيها فاضي (مثال)</text>`;
