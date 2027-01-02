@@ -96,16 +96,16 @@ function drawCurve(){
 watch(curve,drawCurve);
 
 /* lookback replay */
-const W52=52,act=[],stx=[];{let a=40;for(let i=0;i<W52;i++){a-=Math.round(4+rnd()*8);if(a<0)a=0;if(i%9===5)a+=Math.round(40+rnd()*45);act.push(a)}
-let b=26;for(let i=0;i<W52;i++){b-=Math.round(4+rnd()*6);if(b<12)b+=24;stx.push(Math.max(6,b))}}
+const W52=52,OVER=48,act=[];{let a=40;for(let i=0;i<W52;i++){a-=Math.round(4+rnd()*8);if(a<0)a=0;if(i%9===5)a+=Math.round(40+rnd()*45);act.push(a)}}
 const replay=document.getElementById('replay');
 function drawReplay(){
   const W=replay.clientWidth,H=replay.clientHeight;if(!W||!H)return;
-  const ml=4,mr=8,mt=26,mb=26,vmax=Math.max(...act,...stx)*1.08;
+  const ml=4,mr=8,mt=26,mb=26,vmax=Math.max(...act)*1.08;
   const x=i=>ml+(W-ml-mr)*i/(W52-1),y=v=>H-mb-(H-mt-mb)*v/vmax;
   let s=`<line x1="${ml}" x2="${W-mr}" y1="${y(0)}" y2="${y(0)}" stroke="var(--line)"/>`;
+  /* shaded: stock above six weeks of the average demand of 8 a week */
+  act.forEach((v,i)=>{if(v>OVER)s+=`<rect x="${(x(i)-(W-ml-mr)/W52/2).toFixed(1)}" y="${y(v).toFixed(1)}" width="${((W-ml-mr)/W52+.5).toFixed(1)}" height="${(y(OVER)-y(v)).toFixed(1)}" fill="var(--f2)" opacity=".7"/>`});
   s+=`<polyline points="${pts(act.map((v,i)=>[x(i),y(v)]))}" fill="none" stroke="#a9b6c2" stroke-width="2.5" stroke-linejoin="round"/>`;
-  s+=`<polyline points="${pts(stx.map((v,i)=>[x(i),y(v)]))}" fill="none" stroke="var(--acc2)" stroke-width="3" stroke-linejoin="round"/>`;
   let outs=0;act.forEach((v,i)=>{if(v===0){outs++;s+=`<circle cx="${x(i)}" cy="${y(0)}" r="4.5" fill="var(--warm)"/>`}});
   s+=`<text x="${ml}" y="${mt-10}">Stock over the past 52 weeks</text>`;
   s+=`<text x="${W-mr}" y="${H-6}" text-anchor="end" class="wt">${outs} weeks out of stock in the sample</text>`;
@@ -116,7 +116,7 @@ watch(replay,drawReplay);
 /* animated year of one part */
 {
 let s2=67;const r2=()=>(s2=s2*16807%2147483647)/2147483647;
-const W=52,L=3,fc=t=>12+5*Math.sin(2*Math.PI*(t-4)/26);
+const W=52,L=3,BAND=5.6,fc=t=>12+5*Math.sin(2*Math.PI*(t-4)/26);
 const d=[],oh=[],ip=[],rop=[],ord=[],arr=[];let OH=60;const pipe={};
 for(let t=0;t<W;t++)d.push(Math.max(0,Math.round(fc(t)+(r2()-.5)*14)));
 let outs=0;const outW=[],sl=[];
@@ -135,7 +135,7 @@ const money=v=>'$'+Math.round(v).toLocaleString('en-US');
 const el=document.getElementById('yr'),play=document.getElementById('y-play');
 const out={};['wk','sl','sl2','sv','sv2','co','co2','sa','sa2','msg'].forEach(k=>out[k]=document.getElementById('y-'+k));
 const PER=420;let pos=0,running=false,last=0,raf=0,lastMsg='',held=false;
-const msgFor=w=>{for(let t=w;t>=Math.max(0,w-2);t--){if(sl[t])return `Week ${t+1}: demand came in above the forecast range and STX missed ${sl[t]} units. A 98 to 99% target accepts a short week now and then instead of holding extra stock all year.`;if(fl[t])return `Week ${t+1}: the fixed plan ran out and missed ${fl[t]} units of demand. With STX there were ${oh[t]} units still on the shelf.`;if(ord[t])return `Week ${t+1}: the stock position reached the reorder point, so an order for ${ord[t]} units was placed.`;if(arr[t])return `Week ${t+1}: ${arr[t]} units arrived from the supplier.`}
+const msgFor=w=>{for(let t=w;t>=Math.max(0,w-2);t--){if(sl[t])return `Week ${t+1}: demand was higher than planned for and the forecast plan missed ${sl[t]} units. A plan that never runs short would hold much more stock all year.`;if(fl[t])return `Week ${t+1}: the fixed plan ran out and missed ${fl[t]} units of demand. With the forecast plan there were ${oh[t]} units still on the shelf.`;if(ord[t])return `Week ${t+1}: the stock position reached the reorder point, so an order for ${ord[t]} units was placed.`;if(arr[t])return `Week ${t+1}: ${arr[t]} units arrived from the supplier.`}
  return fc(w)>14?'Demand is near its yearly peak, so the reorder point is higher.':fc(w)<10?'Demand is in its low season, so the reorder point drops and less stock is held.':'Each new week of demand is checked against the forecast and its likely range.'};
 function draw(){
  const Wd=el.clientWidth,H=el.clientHeight;if(!Wd||!H)return;
@@ -146,9 +146,9 @@ function draw(){
  let g=`<text x="${ml}" y="${t1-10}">Weekly demand and forecast</text><text x="${ml}" y="${t2-12}">Stock, in units</text>`;
  g+=`<line x1="${ml}" x2="${Wd-mr}" y1="${y1(0)}" y2="${y1(0)}" stroke="var(--line)"/><line x1="${ml}" x2="${Wd-mr}" y1="${y2(0)}" y2="${y2(0)}" stroke="var(--line)"/>`;
  for(let t=0;t<wi;t++)g+=`<rect x="${(x(t)+cw*.18).toFixed(1)}" y="${y1(d[t]).toFixed(1)}" width="${(cw*.64).toFixed(1)}" height="${(y1(0)-y1(d[t])).toFixed(1)}" rx="1.5" fill="var(--f2)"/>`;
- {const up=[],dn=[],md=[];for(let t=0;t<=W;t++){const c=fc(t);up.push([x(t),y1(c+3.5)]);dn.push([x(t),y1(Math.max(0,c-3.5))]);md.push([x(t),y1(c)])}
+ {const up=[],dn=[],md=[];for(let t=0;t<=W;t++){const c=fc(t);up.push([x(t),y1(c+BAND)]);dn.push([x(t),y1(Math.max(0,c-BAND))]);md.push([x(t),y1(c)])}
   g=`<polygon points="${pts([...up,...dn.reverse()])}" fill="var(--f1)" opacity=".7"/>`+g+`<polyline points="${pts(md)}" fill="none" stroke="var(--acc2)" stroke-width="2.5" stroke-dasharray="5 4"/>`;
-  const lx=x(W*.62);g+=`<text x="${lx}" y="${y1(fc(W*.62)+3.5)-6}" text-anchor="middle" class="at">Forecast and its likely range</text>`}
+  const lx=x(W*.62);g+=`<text x="${lx}" y="${y1(fc(W*.62)+BAND)-6}" text-anchor="middle" class="at">Forecast and its likely range</text>`}
  g+=`<polyline points="${pts(rop.map((r,t)=>[x(t+.5),y2(r)]))}" fill="none" stroke="var(--warm)" stroke-width="2" stroke-dasharray="6 5" opacity=".9"/>`;
  const lab=rop[Math.min(W-1,Math.max(0,wi))];g+=`<text x="${Wd-mr}" y="${y2(rop[W-1])-8}" text-anchor="end" class="wt">Reorder point</text>`;
  if(wi>0||frac>0){const step=(arrv,upto)=>{const a=[[x(0),y2(60)]];for(let t=0;t<upto;t++){a.push([x(t),y2(arrv[t])],[x(t+1),y2(arrv[t])])}return a};
@@ -170,8 +170,8 @@ function draw(){
  el.innerHTML=g;
  const k=Math.min(W-1,wi),K=kpi(k),pc=v=>v.toFixed(1).replace('.0','')+'%';out.wk.textContent=Math.min(W,wi+1);
  out.sl.textContent=pc(K.slS);out.sl2.textContent='Fixed plan: '+pc(K.slF);out.sv.textContent=money(K.vS);out.sv2.textContent='Fixed plan: '+money(K.vF);
- out.co.textContent=money(K.cS);out.co2.textContent='Fixed plan: '+money(K.cF);const sv=K.cF-K.cS;out.sa.textContent=money(Math.max(0,sv));out.sa2.textContent=sv>0&&K.cF?Math.round(sv/K.cF*100)+'% lower cost':'About even so far';
- const m=w>=W?`One year for this part: ${money(K.cF-K.cS)} lower cost, ${pc(K.slS)} service instead of ${pc(K.slF)}, and ${money(K.vF-K.vS)} less cash in stock on average. Press Replay to watch again.`:msgFor(k);if(m!==lastMsg){out.msg.textContent=m;lastMsg=m}
+ out.co.textContent=money(K.cS);out.co2.textContent='Fixed plan: '+money(K.cF);const sv=K.cF-K.cS;out.sa.textContent=(sv<0?'-':'')+money(Math.abs(sv));const sh=K.cF?Math.round(sv/K.cF*100):0;out.sa2.textContent=sh>0?sh+'% lower than the fixed plan':sh<0?-sh+'% higher than the fixed plan':'About even so far';
+ const m=w>=W?`One year of this example: ${money(K.cF-K.cS)} lower cost, ${pc(K.slS)} of demand served instead of ${pc(K.slF)}, and ${money(K.vF-K.vS)} less cash in stock on average. Press Replay to watch again.`:msgFor(k);if(m!==lastMsg){out.msg.textContent=m;lastMsg=m}
 }
 const tick=ts=>{if(!running)return;if(last)pos+=(ts-last)/PER;last=ts;if(pos>=W){pos=W;draw();running=false;play.textContent='Play';setTimeout(()=>{if(!running&&!held&&pos>=W&&!reduce){pos=0;start()}},2500);return}draw();raf=requestAnimationFrame(tick)};
 const start=()=>{if(pos>=W)pos=0;running=true;last=0;play.textContent='Pause';cancelAnimationFrame(raf);raf=requestAnimationFrame(tick)};
